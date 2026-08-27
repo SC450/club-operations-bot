@@ -1,0 +1,13 @@
+# Discord client. 2.x is the maintained line; it is async-first.
+discord.py>=2.4,<3
+
+# PostgreSQL driver. psycopg 3 is the modern successor to psycopg2 -- same
+# %s placeholder style you will see in every tutorial and every data job,
+# but with real async support, which the bot's event loop needs.
+psycopg[binary,pool]>=3.2,<4
+
+python-dotenv>=1.0
+
+# Google Sheets sync.
+gspread>=6.1
+google-auth>=2.35

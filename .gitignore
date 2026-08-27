@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+secrets/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+discord.log
+*.log
